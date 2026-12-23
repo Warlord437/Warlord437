@@ -1,8 +1,8 @@
 # Hi, I'm Tathagata
 
-I study agentic AI and human AI interaction. My current question is how teams review work when the author is an AI agent, and how errors move through a chain of agents before a person catches them.
+I am an independent AI researcher. I study how AI agents and the people who review them share the work.
 
-I am an independent researcher and a Lead Research Intern at the University of Calcutta, where I work with Dr Saptarsi Goswami. Before research I was a software engineer at Spinny and an AI product consultant at Mirin Consulting. I studied computer science at VIT and global management and data science at ASU Thunderbird. I am open to research and industry roles.
+Since July 2026 I have been doing independent research on agentic AI and human AI interaction. I am also a Lead Research Intern at the University of Calcutta, where I work with Dr Saptarsi Goswami on pull requests written by AI coding agents and who checks them. Before research I was a software engineer at Spinny and an AI product consultant at Mirin Consulting. I studied computer science at VIT and global management and data science at ASU Thunderbird. I am open to research and industry roles.
 
 ## Research
 
